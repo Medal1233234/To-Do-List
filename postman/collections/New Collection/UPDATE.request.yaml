@@ -1,0 +1,13 @@
+$kind: http-request
+url: http://localhost:5000/api/tasks/6a83d11b60f6473648e192a8
+method: PATCH
+body:
+  type: json
+  content: "{\r
+
+    \  \"title\": \"Complete REST API Assignment - Updated\",\r
+
+    \  \"isCompleted\": true\r
+
+    }"
+order: 2105217369468625

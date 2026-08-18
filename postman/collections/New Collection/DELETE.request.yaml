@@ -1,0 +1,5 @@
+$kind: http-request
+name: DELETE
+url: http://localhost:4000/api/tasks/6a83d11b60f6473648e192a8
+method: DELETE
+order: 2974963416332056

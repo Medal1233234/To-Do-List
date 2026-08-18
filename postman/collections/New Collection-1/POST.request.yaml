@@ -1,0 +1,20 @@
+$kind: http-request
+name: POST
+url: http://localhost:5000/api/tasks/
+method: POST
+body:
+  type: json
+  content: "\r
+
+    {\r
+
+    \  \"title\": \"Complete REST API Assignment\",\r
+
+    \  \"description\": \"Build and test the To-Do REST API\",\r
+
+    \  \"isCompleted\": false,\r
+
+    \  \"dueDate\": \"2026-08-25\"\r
+
+    }"
+order: 1787049098005
